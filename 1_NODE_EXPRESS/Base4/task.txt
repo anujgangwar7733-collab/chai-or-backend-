@@ -1,0 +1,17 @@
+
+Rest Api - json
+
+Get/user-List all user
+
+Get/user/1-Get the user with id 1
+Get/user/2-Get the user with id 2
+Dynamics path parameter
+GET /api/users/:id
+:id -> variable | Dynamics
+
+Post /user-Create a new user
+
+Patch /user/1 -Edit the user with id 1
+
+Delete /user/1 -delete the user with id 1
+
